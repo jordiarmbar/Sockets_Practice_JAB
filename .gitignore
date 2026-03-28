@@ -1,0 +1,48 @@
+# ==========================================
+# 1. EXCLUSIÓN GLOBAL (IGNORAR TODO POR DEFECTO)
+# ==========================================
+/*
+
+# ==========================================
+# 2. LISTA BLANCA (LO QUE SÍ QUEREMOS SUBIR)
+# ==========================================
+!/src/
+!/index.html
+!/config.properties
+!/.gitignore
+!/README.md
+
+# ==========================================
+# 3. FILTRO DE PAQUETES (SOLO TU PRÁCTICA)
+# ==========================================
+# Ignoramos todo lo que haya dentro de src...
+/src/*
+# ...pero hacemos una excepción con tu paquete específico
+!/src/practica1sockets/
+
+# ==========================================
+# 4. ARCHIVOS DE COMPILACIÓN Y TEMPORALES (JAVA)
+# ==========================================
+*.class
+*.jar
+*.war
+*.ear
+build/
+dist/
+nbdist/
+*.log
+
+# ==========================================
+# 5. CONFIGURACIÓN DE NETBEANS (LOCAL)
+# ==========================================
+nbproject/private/
+nbproject/Makefile-*.mk
+nbproject/Package-*.bash
+nbproject/updated-*.xml
+
+# ==========================================
+# 6. ARCHIVOS DEL SISTEMA OPERATIVO
+# ==========================================
+.DS_Store
+Thumbs.db
+desktop.ini
