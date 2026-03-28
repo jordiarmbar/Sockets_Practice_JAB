@@ -70,5 +70,4 @@ El código está organizado en el paquete `practica1sockets` con las siguientes 
 
 \*\*Autor:\*\* Jordi Armengol  
 
-\*\*Asignatura:\*\* Programación de Servicios y Procesos
 
